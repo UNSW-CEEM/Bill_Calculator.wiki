@@ -8,5 +8,7 @@ One or multiple tariff parameters can be stored into json file (as also provided
 
 The output is total kWh and all tariff components. The example python file shows the steps you need to take to apply the tariff. Also there is a jupyter notebook file with the steps of applying the tariff and visualising the outputs.
 
+This code is used in the bigger project (Tariff Design and Analysis project) which can be found here: https://github.com/UNSW-CEEM/TDA_Python
 For any questions/recommendations please contact Navid Haghdadi (n.haghdadi@unsw.edu.au)
+
 
